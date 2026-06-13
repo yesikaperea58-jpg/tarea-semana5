@@ -1,0 +1,14 @@
+Ruta 1: http://localhost:3000
+- Descripción: Esta es la ruta raíz del servidor.
+- Respuesta: El servidor devuelve el texto "Servidor activo"
+- Propósito: Permite verificar que el servidor está funcionando correctamente.
+
+Ruta 2: http://localhost:3000/saludo
+- Descripción: Esta es una ruta GET que devuelve un saludo genérico.
+- Respuesta: El servidor devuelve el texto "Hola comunidad"
+- Propósito: Demuestra cómo crear una ruta fija en Express.
+
+Ruta 3: http://localhost:3000/mensaje/juan
+- Descripción: Esta es una ruta GET con un parámetro dinámico (:nombre).
+- Respuesta: El servidor devuelve "Hola " concatenado con el nombre proporcionado (en este caso "juan", resultando en "Hola juan").
+- Propósito: Muestra cómo capturar parámetros de la URL y utilizarlos en la respuesta del servidor.

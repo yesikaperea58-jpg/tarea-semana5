@@ -1,0 +1,15 @@
+¿Qué hace la ruta POST /reporte?
+
+La ruta POST /reporte recibe un objeto JSON que contiene un campo "mensaje" en el cuerpo de la solicitud. Cuando se envían datos a través de una solicitud POST, el servidor extrae el mensaje del objeto req.body, y devuelve una respuesta JSON con dos campos:
+- "estado": Un texto que confirma que el reporte fue recibido
+- "mensaje": El mensaje que fue enviado originalmente
+
+¿Para qué podría servir en una aplicación comunitaria?
+
+En una aplicación comunitaria, esta ruta POST /reporte sería muy útil para crear un sistema de reportes y alertas. Los usuarios podrían usar esta funcionalidad para:
+- Reportar problemas o incidentes en la comunidad
+- Enviar alertas de seguridad
+- Comunicar eventos importantes
+- Registrar quejas o sugerencias de manera estructurada
+
+El servidor podría guardar estos reportes en una base de datos, enviar notificaciones a administradores, o crear un registro de auditoría. Esto permitiría que la comunidad se comunique de forma organizada y centralizada, mejorando la transparencia y facilitando la gestión de información crítica.
